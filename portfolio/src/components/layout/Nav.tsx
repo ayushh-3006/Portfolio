@@ -9,6 +9,7 @@ import {
 import { useState, useEffect } from "react";
 import Image from "next/image";
 
+import { ResumeLink } from "@/components/ui/ResumeLink";
 import { site } from "@/config/site";
 import type { Dictionary, Locale } from "@/i18n";
 import { localePath } from "@/i18n";
@@ -47,8 +48,9 @@ export function Nav({ d, locale }: { d: Dictionary["nav"]; locale: Locale }) {
 
       // Automatically select the last section if scrolled to the absolute bottom
       if (
+        links.length > 0 &&
         window.innerHeight + window.scrollY >=
-        document.documentElement.scrollHeight - 10
+          document.documentElement.scrollHeight - 10
       ) {
         currentSection = links[links.length - 1].href;
       }
@@ -116,18 +118,7 @@ export function Nav({ d, locale }: { d: Dictionary["nav"]; locale: Locale }) {
         </ul>
 
         <div className="flex items-center gap-2">
-          <a
-            href="/ayush_resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={(e) => {
-              const link = document.createElement("a");
-              link.href = "/ayush_resume.pdf";
-              link.download = "Ayush_Kumar_Singh_Resume.pdf";
-              document.body.appendChild(link);
-              link.click();
-              document.body.removeChild(link);
-            }}
+          <ResumeLink
             className="hidden items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-[12px] font-bold tracking-widest text-white uppercase transition-all hover:bg-white/[0.05] hover:border-white/40 sm:inline-flex"
           >
             READ RESUME
@@ -148,7 +139,7 @@ export function Nav({ d, locale }: { d: Dictionary["nav"]; locale: Locale }) {
               <line x1="16" y1="17" x2="8" y2="17" />
               <polyline points="10 9 9 9 8 9" />
             </svg>
-          </a>
+          </ResumeLink>
 
           <button
             type="button"
@@ -199,23 +190,12 @@ export function Nav({ d, locale }: { d: Dictionary["nav"]; locale: Locale }) {
                 </li>
               ))}
               <li>
-                <a
-                  href="/ayush_resume.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={() => {
-                    setOpen(false);
-                    const link = document.createElement("a");
-                    link.href = "/ayush_resume.pdf";
-                    link.download = "Ayush_Kumar_Singh_Resume.pdf";
-                    document.body.appendChild(link);
-                    link.click();
-                    document.body.removeChild(link);
-                  }}
+                <ResumeLink
+                  onAfterClick={() => setOpen(false)}
                   className="text-accent block py-4 text-[17px] font-medium uppercase tracking-wider"
                 >
                   READ RESUME
-                </a>
+                </ResumeLink>
               </li>
             </ul>
           </motion.div>

@@ -3,9 +3,8 @@
 import { motion } from "motion/react";
 import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow, Section, SectionTitle } from "@/components/ui/Section";
-import type { Dictionary } from "@/i18n";
 
-export function Problems({ d: _ }: { d: Dictionary["problems"] }) {
+export function Problems() {
   return (
     <Section id="about">
       <div className="grid gap-14 lg:grid-cols-2 lg:gap-8 items-center">

@@ -113,9 +113,17 @@ export async function isAuthenticated(): Promise<boolean> {
 const attempts = new Map<string, { count: number; firstAt: number }>();
 const WINDOW_MS = 15 * 60 * 1000;
 const MAX_ATTEMPTS = 8;
+const MAX_TRACKED_KEYS = 1000;
 
 export function registerFailedAttempt(key: string): void {
   const now = Date.now();
+  if (attempts.size >= MAX_TRACKED_KEYS) {
+    for (const [trackedKey, tracked] of attempts) {
+      if (now - tracked.firstAt > WINDOW_MS) {
+        attempts.delete(trackedKey);
+      }
+    }
+  }
   const entry = attempts.get(key);
   if (!entry || now - entry.firstAt > WINDOW_MS) {
     attempts.set(key, { count: 1, firstAt: now });

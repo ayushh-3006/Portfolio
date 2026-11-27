@@ -61,12 +61,15 @@ export async function logout(): Promise<void> {
  */
 export async function markRead(id: string, read: boolean): Promise<void> {
   if (!(await isAuthenticated())) return;
+  if (typeof id !== "string" || !id.trim() || id.length > 128) return;
+  if (typeof read !== "boolean") return;
   await getStore().setRead(id, read);
   revalidatePath("/admin");
 }
 
 export async function deleteEnquiry(id: string): Promise<void> {
   if (!(await isAuthenticated())) return;
+  if (typeof id !== "string" || !id.trim() || id.length > 128) return;
   await getStore().remove(id);
   revalidatePath("/admin");
 }

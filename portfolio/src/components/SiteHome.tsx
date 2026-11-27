@@ -44,7 +44,7 @@ export function SiteHome({ locale }: { locale: Locale }) {
       <main id="main" className="flex-1">
         <Hero d={d.hero} profile={d.profile} locale={locale} />
         <TrustStrip d={d.trust} />
-        <Problems d={d.problems} />
+        <Problems />
         <Projects d={d.projects} />
         <CapabilityMap d={d.capabilities} />
         <WhyMe d={d.whyMe} />

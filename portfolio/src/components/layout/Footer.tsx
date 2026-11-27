@@ -1,3 +1,4 @@
+import { ResumeLink } from "@/components/ui/ResumeLink";
 import { Container } from "@/components/ui/Section";
 import { site } from "@/config/site";
 import type { Dictionary, Locale } from "@/i18n";
@@ -75,24 +76,23 @@ export function Footer({
               <ul className="mt-4 space-y-2.5">
                 {site.socials.map((social) => (
                   <li key={social.label}>
-                    <a
-                      href={social.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      onClick={(e) => {
-                        if (social.label === "Resume") {
-                          const link = document.createElement("a");
-                          link.href = social.href;
-                          link.download = "Ayush_Kumar_Singh_Resume.pdf";
-                          document.body.appendChild(link);
-                          link.click();
-                          document.body.removeChild(link);
-                        }
-                      }}
-                      className="text-muted hover:text-ink text-[14px] transition-colors"
-                    >
-                      {social.label}
-                    </a>
+                    {social.label === "Resume" ? (
+                      <ResumeLink
+                        href={social.href}
+                        className="text-muted hover:text-ink text-[14px] transition-colors"
+                      >
+                        {social.label}
+                      </ResumeLink>
+                    ) : (
+                      <a
+                        href={social.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-muted hover:text-ink text-[14px] transition-colors"
+                      >
+                        {social.label}
+                      </a>
+                    )}
                   </li>
                 ))}
               </ul>

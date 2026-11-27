@@ -7,9 +7,16 @@
  * one place.
  */
 
+const RESUME_HREF = "/ayush_resume.pdf";
+
 export const site = {
   name: "Ayush Kumar Singh",
   url: "https://ayushkumarsingh.vercel.app", // Replace with your actual production domain
+
+  resume: {
+    href: RESUME_HREF,
+    downloadName: "Ayush_Kumar_Singh_Resume.pdf",
+  },
 
   /**
    * The file lives in `public/`. `focus` is the object-position used when the
@@ -43,7 +50,7 @@ export const site = {
     },
     {
       label: "Resume",
-      href: "/ayush_resume.pdf",
+      href: RESUME_HREF,
     },
   ] as { label: string; href: string }[],
 
