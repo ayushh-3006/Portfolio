@@ -117,12 +117,12 @@ export function Nav({ d, locale }: { d: Dictionary["nav"]; locale: Locale }) {
 
         <div className="flex items-center gap-2">
           <a
-            href="/resume.pdf"
+            href="/ayush_resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             onClick={(e) => {
               const link = document.createElement("a");
-              link.href = "/resume.pdf";
+              link.href = "/ayush_resume.pdf";
               link.download = "Ayush_Kumar_Singh_Resume.pdf";
               document.body.appendChild(link);
               link.click();
@@ -200,13 +200,13 @@ export function Nav({ d, locale }: { d: Dictionary["nav"]; locale: Locale }) {
               ))}
               <li>
                 <a
-                  href="/resume.pdf"
+                  href="/ayush_resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => {
                     setOpen(false);
                     const link = document.createElement("a");
-                    link.href = "/resume.pdf";
+                    link.href = "/ayush_resume.pdf";
                     link.download = "Ayush_Kumar_Singh_Resume.pdf";
                     document.body.appendChild(link);
                     link.click();

@@ -43,7 +43,7 @@ export const site = {
     },
     {
       label: "Resume",
-      href: "/resume.pdf",
+      href: "/ayush_resume.pdf",
     },
   ] as { label: string; href: string }[],
 
