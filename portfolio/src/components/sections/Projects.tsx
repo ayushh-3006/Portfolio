@@ -26,7 +26,7 @@ export function Projects({ d }: { d: Dictionary["projects"] }) {
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
+                  className="aspect-[2/1] w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                 />
               ) : (
                 <div className="flex aspect-[16/9] h-[300px] w-full flex-col items-center justify-center bg-surface/30">

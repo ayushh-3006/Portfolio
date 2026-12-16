@@ -104,7 +104,7 @@ export function Nav({ d, locale }: { d: Dictionary["nav"]; locale: Locale }) {
               <a
                 href={link.href}
                 className={cn(
-                  "block rounded-full px-4 py-1.5 text-[14px] font-medium transition-colors duration-200",
+                  "block whitespace-nowrap rounded-full px-3 py-1.5 text-[14px] font-medium transition-colors duration-200 xl:px-4",
                   activeLink === link.href
                     ? "bg-white/10 text-white"
                     : "text-muted hover:bg-white/5 hover:text-ink",

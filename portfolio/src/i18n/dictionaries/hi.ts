@@ -46,6 +46,7 @@ export const hi: Dictionary = {
     links: [
       { label: "होम", href: "#top" },
       { label: "मेरे बारे में", href: "#about" },
+      { label: "अनुभव", href: "#experience" },
       { label: "प्रोजेक्ट्स", href: "#projects" },
       { label: "हुनर", href: "#capabilities" },
       { label: "मेरे साथ क्यों?", href: "#why" },
@@ -157,6 +158,56 @@ export const hi: Dictionary = {
     ],
   },
 
+  experience: {
+    eyebrow: "अनुभव",
+    title: "मैंने कहाँ काम किया है",
+    lede: "प्रोडक्शन वेब एप्लिकेशन, API इंटीग्रेशन और मल्टी-रिपॉज़िटरी कोडबेस में व्यावहारिक सॉफ़्टवेयर इंजीनियरिंग अनुभव।",
+    items: [
+      {
+        id: "clientcode-ai",
+        role: "Software Engineer Intern",
+        company: "ClientCode AI Innovation Private Limited",
+        duration: "October 2026 – Present",
+        workMode: "Remote",
+        current: true,
+        highlights: [
+          "Frontend & Backend Development",
+          "API Integration",
+          "Full-Stack Development",
+          "20+ Pull Requests",
+        ],
+        responsibilities: [
+          [
+            { text: "एक इंश्योरेंस कंपनी के वेब एप्लिकेशन के लिए " },
+            { text: "API इंटीग्रेशन", strong: true },
+            { text: " सहित " },
+            { text: "फ्रंटएंड और बैकएंड", strong: true },
+            { text: " कार्यक्षमता विकसित की।" },
+          ],
+          [
+            { text: "एक " },
+            { text: "फुल-स्टैक", strong: true },
+            { text: " सोशल-सर्विस एप्लिकेशन " },
+            { text: "UrbanCare (Sangathan)", strong: true },
+            { text: " में फ्रंटएंड, बैकएंड और एप्लिकेशन इंटीग्रेशन पर योगदान दिया।" },
+          ],
+          [
+            { text: "एक हर्बल-प्रोडक्ट्स ई-कॉमर्स प्लेटफ़ॉर्म के लिए " },
+            { text: "फ्रंटएंड और बैकएंड", strong: true },
+            { text: " फ़ीचर्स को बेहतर बनाया।" },
+          ],
+          [
+            { text: "विभिन्न प्रोजेक्ट रिपॉज़िटरीज़ में " },
+            { text: "20+ पुल रिक्वेस्ट्स", strong: true },
+            {
+              text: " मर्ज किए और फ़ीचर सुधार तथा कोड क्वालिटी में योगदान दिया।",
+            },
+          ],
+        ],
+      },
+    ],
+  },
+
   projects: {
     eyebrow: "प्रोजेक्ट्स",
     title: "मैंने क्या बनाया है",
@@ -183,6 +234,26 @@ export const hi: Dictionary = {
         githubUrl: "https://github.com/ayushh-3006/Food-Delivery-App",
       },
       {
+        id: "queueflow",
+        title: "QueueFlow",
+        description:
+          "एक स्मार्ट डिजिटल क्यू और अपॉइंटमेंट मैनेजमेंट प्लेटफ़ॉर्म जो व्यवसायों को रीयल-टाइम क्यू ट्रैकिंग और केंद्रीकृत प्रबंधन के ज़रिए कस्टमर फ़्लो व्यवस्थित करने, अपॉइंटमेंट संभालने और प्रतीक्षा समय कम करने में मदद करता है।",
+        tags: ["Next.js", "TypeScript", "Tailwind CSS", "Node.js", "Express.js", "Clerk"],
+        image: "/queueflow.png",
+        liveUrl: "https://hackinnovate-2026.vercel.app/",
+        githubUrl: "https://github.com/ayushh-3006/QueueFlow",
+      },
+      {
+        id: "dealflow",
+        title: "DealFlow",
+        description:
+          "एक आधुनिक डील और अपॉर्च्युनिटी मैनेजमेंट प्लेटफ़ॉर्म जिसे बिज़नेस डील्स को व्यवस्थित करने, वर्कफ़्लो को सुगम बनाने और अवसरों को ट्रैक व मैनेज करने के लिए एक केंद्रीकृत इंटरफ़ेस प्रदान करने हेतु बनाया गया है।",
+        tags: ["Next.js", "TypeScript", "Express.js", "PostgreSQL", "Prisma", "Clerk"],
+        image: "/dealflow.png",
+        liveUrl: "https://deal-flow-ruddy-two.vercel.app/",
+        githubUrl: "https://github.com/ayushh-3006/DealFlow",
+      },
+      {
         id: "project-3",
         title: "TalkX",
         description:
@@ -198,39 +269,69 @@ export const hi: Dictionary = {
 
 
   capabilities: {
-    eyebrow: "Skills",
-    title: "The tools I use to build.",
-    lede: "A practical stack I've worked with to build full-stack applications, backend services, and AI-powered products.",
+    index: "04",
+    eyebrow: "SKILLS",
+    titleBefore: "The ",
+    titleHighlight: "stack",
+    titleAfter: " I reach for.",
     groups: [
       {
         id: "languages",
-        label: "भाषाएँ",
-        headline: "",
+        label: "प्रोग्रामिंग भाषाएँ",
         items: ["Java", "JavaScript", "TypeScript", "SQL"],
       },
       {
-        id: "frameworks",
-        label: "फ्रेमवर्क",
-        headline: "",
-        items: ["React", "Next.js", "Node.js", "Express.js"],
+        id: "frontend",
+        label: "फ्रंटएंड डेवलपमेंट",
+        items: [
+          "React.js",
+          "Next.js",
+          "HTML5",
+          "CSS3",
+          "Tailwind CSS",
+          "Framer Motion",
+        ],
       },
       {
-        id: "tools",
-        label: "टूल्स",
-        headline: "",
-        items: ["Git", "GitHub", "Postman", "OAuth 2.0"],
+        id: "backend",
+        label: "बैकएंड डेवलपमेंट",
+        items: [
+          "Node.js",
+          "Express.js",
+          "REST APIs",
+          "JWT Authentication",
+          "OAuth 2.0",
+          "WebSockets",
+        ],
       },
       {
         id: "databases",
-        label: "डेटाबेस",
-        headline: "",
-        items: ["MongoDB", "MySQL"],
+        label: "डेटाबेस और स्टोरेज",
+        items: ["MongoDB", "MySQL", "PostgreSQL", "Prisma ORM", "Cloudinary"],
       },
       {
         id: "ai",
-        label: "AI / ML",
-        headline: "",
-        items: ["Generative AI", "LLM APIs"],
+        label: "AI / GenAI",
+        items: [
+          "Generative AI",
+          "LLM APIs",
+          "Groq API",
+          "Retrieval-Augmented Generation (RAG)",
+        ],
+      },
+      {
+        id: "tools",
+        label: "डेवलपर टूल्स और प्रॉब्लम सॉल्विंग",
+        items: [
+          "Git",
+          "GitHub",
+          "Postman",
+          "VS Code",
+          "Vercel",
+          "Render",
+          "Data Structures & Algorithms",
+          "Competitive Programming",
+        ],
       },
     ],
   },

@@ -261,9 +261,27 @@
   transform-origin: top;
 }
 
+@keyframes star-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: var(--star-opacity, 0.3);
+  }
+  50% {
+    transform: translate3d(var(--star-dx, 6px), var(--star-dy, -10px), 0);
+    opacity: calc(var(--star-opacity, 0.3) * 1.5);
+  }
+}
+
+.star-drift {
+  animation: star-drift var(--star-duration, 16s) ease-in-out infinite;
+  animation-delay: var(--star-delay, 0s);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .grid-drift,
-  .rule-sweep {
+  .rule-sweep,
+  .star-drift {
     animation: none !important;
   }
 }

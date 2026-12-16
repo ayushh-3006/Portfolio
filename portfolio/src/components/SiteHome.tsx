@@ -3,6 +3,7 @@ import { MobileContactBar } from "@/components/layout/MobileContactBar";
 import { Nav } from "@/components/layout/Nav";
 import { CapabilityMap } from "@/components/sections/CapabilityMap";
 import { Contact } from "@/components/sections/Contact";
+import { Experience } from "@/components/sections/Experience";
 import { Hero } from "@/components/sections/Hero";
 import { Problems } from "@/components/sections/Problems";
 import { TrustStrip } from "@/components/sections/TrustStrip";
@@ -45,6 +46,7 @@ export function SiteHome({ locale }: { locale: Locale }) {
         <Hero d={d.hero} profile={d.profile} locale={locale} />
         <TrustStrip d={d.trust} />
         <Problems />
+        <Experience d={d.experience} />
         <Projects d={d.projects} />
         <CapabilityMap d={d.capabilities} />
         <WhyMe d={d.whyMe} />

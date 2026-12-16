@@ -39,6 +39,7 @@ export const en = {
     links: [
       { label: "Home", href: "#top" },
       { label: "About", href: "#about" },
+      { label: "Experience", href: "#experience" },
       { label: "Projects", href: "#projects" },
       { label: "Skills", href: "#capabilities" },
       { label: "Why Me", href: "#why" },
@@ -152,6 +153,60 @@ export const en = {
     ],
   },
 
+  experience: {
+    eyebrow: "Experience",
+    title: "Where I've Shipped",
+    lede: "Hands-on software engineering work across production web applications, integrations, and collaborative codebases.",
+    items: [
+      {
+        id: "clientcode-ai",
+        role: "Software Engineer Intern",
+        company: "ClientCode AI Innovation Private Limited",
+        duration: "October 2026 – Present",
+        workMode: "Remote",
+        current: true,
+        highlights: [
+          "Frontend & Backend Development",
+          "API Integration",
+          "Full-Stack Development",
+          "20+ Pull Requests",
+        ],
+        responsibilities: [
+          [
+            { text: "Developed " },
+            { text: "frontend and backend", strong: true },
+            {
+              text: " functionality for an insurance company's web application, including ",
+            },
+            { text: "API integration", strong: true },
+            { text: "." },
+          ],
+          [
+            { text: "Contributed to " },
+            { text: "UrbanCare (Sangathan)", strong: true },
+            { text: ", a " },
+            { text: "full-stack", strong: true },
+            {
+              text: " social-service application, working across frontend, backend, and application integration.",
+            },
+          ],
+          [
+            { text: "Enhanced " },
+            { text: "frontend and backend", strong: true },
+            { text: " features for an herbal-products e-commerce platform." },
+          ],
+          [
+            { text: "Merged " },
+            { text: "20+ pull requests", strong: true },
+            {
+              text: " across multiple project repositories, contributing feature enhancements and code improvements.",
+            },
+          ],
+        ],
+      },
+    ],
+  },
+
   projects: {
     eyebrow: "Projects",
     title: "What I Build",
@@ -178,6 +233,26 @@ export const en = {
         githubUrl: "https://github.com/ayushh-3006/Food-Delivery-App",
       },
       {
+        id: "queueflow",
+        title: "QueueFlow",
+        description:
+          "A smart digital queue and appointment management platform that helps businesses streamline customer flow, manage appointments, and reduce waiting times through real-time queue tracking and centralized management.",
+        tags: ["Next.js", "TypeScript", "Tailwind CSS", "Node.js", "Express.js", "Clerk"],
+        image: "/queueflow.png",
+        liveUrl: "https://hackinnovate-2026.vercel.app/",
+        githubUrl: "https://github.com/ayushh-3006/QueueFlow",
+      },
+      {
+        id: "dealflow",
+        title: "DealFlow",
+        description:
+          "A modern deal and opportunity management platform designed to organize business deals, streamline workflows, and provide a centralized interface for tracking and managing opportunities.",
+        tags: ["Next.js", "TypeScript", "Express.js", "PostgreSQL", "Prisma", "Clerk"],
+        image: "/dealflow.png",
+        liveUrl: "https://deal-flow-ruddy-two.vercel.app/",
+        githubUrl: "https://github.com/ayushh-3006/DealFlow",
+      },
+      {
         id: "project-3",
         title: "TalkX",
         description:
@@ -193,39 +268,69 @@ export const en = {
 
 
   capabilities: {
-    eyebrow: "Skills",
-    title: "The tools I use to build.",
-    lede: "A practical stack I've worked with to build full-stack applications, backend services, and AI-powered products.",
+    index: "04",
+    eyebrow: "SKILLS",
+    titleBefore: "The ",
+    titleHighlight: "stack",
+    titleAfter: " I reach for.",
     groups: [
       {
         id: "languages",
-        label: "Languages",
-        headline: "",
+        label: "Programming Languages",
         items: ["Java", "JavaScript", "TypeScript", "SQL"],
       },
       {
-        id: "frameworks",
-        label: "Frameworks",
-        headline: "",
-        items: ["React", "Next.js", "Node.js", "Express.js"],
+        id: "frontend",
+        label: "Frontend Development",
+        items: [
+          "React.js",
+          "Next.js",
+          "HTML5",
+          "CSS3",
+          "Tailwind CSS",
+          "Framer Motion",
+        ],
       },
       {
-        id: "tools",
-        label: "Tools",
-        headline: "",
-        items: ["Git", "GitHub", "Postman", "OAuth 2.0"],
+        id: "backend",
+        label: "Backend Development",
+        items: [
+          "Node.js",
+          "Express.js",
+          "REST APIs",
+          "JWT Authentication",
+          "OAuth 2.0",
+          "WebSockets",
+        ],
       },
       {
         id: "databases",
-        label: "Databases",
-        headline: "",
-        items: ["MongoDB", "MySQL"],
+        label: "Databases & Storage",
+        items: ["MongoDB", "MySQL", "PostgreSQL", "Prisma ORM", "Cloudinary"],
       },
       {
         id: "ai",
-        label: "AI / ML",
-        headline: "",
-        items: ["Generative AI", "LLM APIs"],
+        label: "AI / GenAI",
+        items: [
+          "Generative AI",
+          "LLM APIs",
+          "Groq API",
+          "Retrieval-Augmented Generation (RAG)",
+        ],
+      },
+      {
+        id: "tools",
+        label: "Developer Tools & Problem Solving",
+        items: [
+          "Git",
+          "GitHub",
+          "Postman",
+          "VS Code",
+          "Vercel",
+          "Render",
+          "Data Structures & Algorithms",
+          "Competitive Programming",
+        ],
       },
     ],
   },

@@ -7,7 +7,7 @@
  * one place.
  */
 
-const RESUME_HREF = "/ayush_resume.pdf";
+const RESUME_HREF = "/Ayush_gen_ai_resume%20(2).pdf";
 
 export const site = {
   name: "Ayush Kumar Singh",
